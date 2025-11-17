@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package com.hlyam.waiter;
+
+option java_multiple_files = true;
+option java_package = "com.hlyam.waiter.grpc";
+option java_outer_classname = "WaiterProto";
+
+service WaiterService {
+  rpc CreateOrder(CreateOrderRequest) returns (OrderResponse);
+}
+
+message CreateOrderRequest {
+  string order = 1;
+}
+
+message OrderResponse {
+  string message = 1;
+}

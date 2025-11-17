@@ -1,0 +1,6 @@
+square@square-Aspire-V5-471G:~/Documents/git-clone/student-registration-java$ git stash
+
+square@square-Aspire-V5-471G:~/Documents/git-clone/student-registration-java$ git stash pop
+
+square@square-Aspire-V5-471G:~/Documents/git-clone/student-registration-java$ git push origin test
+
